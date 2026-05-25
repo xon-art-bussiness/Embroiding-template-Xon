@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XON — Premium Embroidery Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-x">X</span><span class="logo-on">ON</span>
+        <span class="logo-tagline">Embroidery Studio</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#infrastructure" class="nav-link">Infrastructure</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════ PAGE 1: HERO ══════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <div class="hero-badge reveal">Crafted Since 1998</div>
+      <h1 class="hero-heading reveal">
+        <span class="text-cycle" id="textCycle">Where Thread Becomes Art</span>
+      </h1>
+      <p class="hero-sub reveal">Precision embroidery. Timeless textile craft. Every stitch a signature of excellence.</p>
+      <div class="hero-btns reveal">
+        <a href="#services" class="btn btn-primary">Explore Designs</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-num">25+</span><span class="stat-label">Years Legacy</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">12K</span><span class="stat-label">Designs Created</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Client Delight</span></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="fabric-bg"></div>
+      <div class="embroidery-canvas">
+        <svg id="embroidery-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <!-- Fabric hoop outer ring -->
+          <circle cx="200" cy="200" r="185" fill="none" stroke="#c8a96e" stroke-width="10" opacity="0.3"/>
+          <circle cx="200" cy="200" r="175" fill="none" stroke="#c8a96e" stroke-width="3" opacity="0.5" stroke-dasharray="8 4"/>
+          <circle cx="200" cy="200" r="168" fill="none" stroke="#c8a96e" stroke-width="1" opacity="0.3"/>
+
+          <!-- Fabric texture grid -->
+          <g class="fabric-grid" opacity="0.06">
+            <line x1="35" y1="35" x2="365" y2="35" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="55" x2="365" y2="55" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="75" x2="365" y2="75" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="95" x2="365" y2="95" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="115" x2="365" y2="115" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="135" x2="365" y2="135" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="155" x2="365" y2="155" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="175" x2="365" y2="175" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="195" x2="365" y2="195" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="215" x2="365" y2="215" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="235" x2="365" y2="235" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="255" x2="365" y2="255" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="275" x2="365" y2="275" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="295" x2="365" y2="295" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="315" x2="365" y2="315" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="335" x2="365" y2="335" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="355" x2="365" y2="355" stroke="#d4b896" stroke-width="1"/>
+            <line x1="35" y1="35" x2="35" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="55" y1="35" x2="55" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="75" y1="35" x2="75" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="95" y1="35" x2="95" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="115" y1="35" x2="115" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="135" y1="35" x2="135" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="155" y1="35" x2="155" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="175" y1="35" x2="175" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="195" y1="35" x2="195" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="215" y1="35" x2="215" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="235" y1="35" x2="235" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="255" y1="35" x2="255" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="275" y1="35" x2="275" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="295" y1="35" x2="295" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="315" y1="35" x2="315" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="335" y1="35" x2="335" y2="365" stroke="#d4b896" stroke-width="1"/>
+            <line x1="355" y1="35" x2="355" y2="365" stroke="#d4b896" stroke-width="1"/>
+          </g>
+
+          <!-- Leaf stems -->
+          <g class="leaves">
+            <path class="leaf-path" d="M200 200 Q170 240 155 270" fill="none" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round"/>
+            <path class="leaf-path" d="M200 200 Q230 240 245 270" fill="none" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round"/>
+            <path class="leaf-path" d="M200 200 Q155 210 130 195" fill="none" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round"/>
+            <path class="leaf-path" d="M200 200 Q245 210 270 195" fill="none" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Leaf shapes -->
+            <ellipse class="leaf" cx="147" cy="280" rx="18" ry="10" fill="#4a7c59" transform="rotate(-30 147 280)" opacity="0"/>
+            <ellipse class="leaf" cx="253" cy="280" rx="18" ry="10" fill="#4a7c59" transform="rotate(30 253 280)" opacity="0"/>
+            <ellipse class="leaf" cx="120" cy="193" rx="18" ry="9" fill="#4a7c59" transform="rotate(10 120 193)" opacity="0"/>
+            <ellipse class="leaf" cx="280" cy="193" rx="18" ry="9" fill="#4a7c59" transform="rotate(-10 280 193)" opacity="0"/>
+          </g>
+
+          <!-- Petals — 8 petals -->
+          <!-- Petal 1 top -->
+          <path class="petal" id="p1" d="M200 200 Q185 160 200 130 Q215 160 200 200" fill="#e8a0b8" stroke="#c4607a" stroke-width="1.5" opacity="0"/>
+          <!-- Petal 2 top-right -->
+          <path class="petal" id="p2" d="M200 200 Q235 170 255 145 Q240 175 200 200" fill="#f2b8c6" stroke="#c4607a" stroke-width="1.5" opacity="0"/>
+          <!-- Petal 3 right -->
+          <path class="petal" id="p3" d="M200 200 Q245 195 270 200 Q245 215 200 200" fill="#e8a0b8" stroke="#c4607a" stroke-width="1.5" opacity="0"/>
+          <!-- Petal 4 bottom-right -->
+          <path class="petal" id="p4" d="M200 200 Q235 230 255 255 Q225 240 200 200" fill="#f2b8c6" stroke="#c4607a" stroke-width="1.5" opacity="0"/>
+          <!-- Petal 5 bottom -->
+          <path class="petal" id="p5" d="M200 200 Q185 240 200 270 Q215 240 200 200" fill="#e8a0b8" stroke="#c4607a" stroke-width="1.5" opacity="0"/>
+          <!-- Petal 6 bottom-left -->
+          <path class="petal" id="p6" d="M200 200 Q165 230 145 255 Q170 235 200 200" fill="#f2b8c6" stroke="#c4607a" stroke-width="1.5" opacity="0"/>
+          <!-- Petal 7 left -->
+          <path class="petal" id="p7" d="M200 200 Q155 195 130 200 Q155 215 200 200" fill="#e8a0b8" stroke="#c4607a" stroke-width="1.5" opacity="0"/>
+          <!-- Petal 8 top-left -->
+          <path class="petal" id="p8" d="M200 200 Q165 170 145 145 Q170 175 200 200" fill="#f2b8c6" stroke="#c4607a" stroke-width="1.5" opacity="0"/>
+
+          <!-- Stitch lines on petals -->
+          <g class="petal-stitches" opacity="0">
+            <line x1="200" y1="195" x2="200" y2="140" stroke="#c4607a" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+            <line x1="200" y1="195" x2="247" y2="155" stroke="#c4607a" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+            <line x1="200" y1="200" x2="262" y2="200" stroke="#c4607a" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+            <line x1="200" y1="205" x2="247" y2="245" stroke="#c4607a" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+            <line x1="200" y1="205" x2="200" y2="262" stroke="#c4607a" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+            <line x1="200" y1="205" x2="153" y2="245" stroke="#c4607a" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+            <line x1="200" y1="200" x2="138" y2="200" stroke="#c4607a" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+            <line x1="200" y1="195" x2="153" y2="155" stroke="#c4607a" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+          </g>
+
+          <!-- Inner petal details (satin stitch look) -->
+          <g class="inner-stitches" opacity="0">
+            <path d="M200 200 Q190 175 200 155" fill="none" stroke="#f7d0dc" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M200 200 Q210 175 200 155" fill="none" stroke="#f7d0dc" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M200 200 Q222 187 237 172" fill="none" stroke="#f7d0dc" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M200 200 Q230 197 248 200" fill="none" stroke="#f7d0dc" stroke-width="1.5" stroke-linecap="round"/>
+          </g>
+
+          <!-- Center of flower -->
+          <circle class="flower-center" cx="200" cy="200" r="0" fill="#f5c842" stroke="#d4a017" stroke-width="2"/>
+          <circle class="flower-center-inner" cx="200" cy="200" r="0" fill="#f9e076"/>
+
+          <!-- Center French knots -->
+          <g class="knots" opacity="0">
+            <circle cx="200" cy="200" r="2.5" fill="#c4860a"/>
+            <circle cx="194" cy="197" r="2" fill="#d4a017"/>
+            <circle cx="206" cy="197" r="2" fill="#d4a017"/>
+            <circle cx="200" cy="193" r="2" fill="#d4a017"/>
+            <circle cx="200" cy="207" r="2" fill="#d4a017"/>
+            <circle cx="194" cy="203" r="1.5" fill="#f5c842"/>
+            <circle cx="206" cy="203" r="1.5" fill="#f5c842"/>
+          </g>
+
+          <!-- Thread/needle effect -->
+          <g class="needle-thread">
+            <line class="thread-line" x1="200" y1="200" x2="200" y2="200" stroke="#c8a96e" stroke-width="1" opacity="0.7" stroke-linecap="round"/>
+            <circle class="needle-tip" cx="200" cy="200" r="3" fill="#e8e8e8" stroke="#aaa" stroke-width="1"/>
+          </g>
+
+          <!-- Decorative corner stitches -->
+          <g class="corner-deco" opacity="0.4">
+            <path d="M60 60 L80 60 M60 60 L60 80" fill="none" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M340 60 L320 60 M340 60 L340 80" fill="none" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M60 340 L80 340 M60 340 L60 320" fill="none" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M340 340 L320 340 M340 340 L340 320" fill="none" stroke="#c8a96e" stroke-width="1.5" stroke-linecap="round"/>
+          </g>
+
+          <!-- Outer ring decorative dots -->
+          <g class="ring-dots">
+            <circle cx="200" cy="28" r="3" fill="#c8a96e" opacity="0.5"/>
+            <circle cx="200" cy="372" r="3" fill="#c8a96e" opacity="0.5"/>
+            <circle cx="28" cy="200" r="3" fill="#c8a96e" opacity="0.5"/>
+            <circle cx="372" cy="200" r="3" fill="#c8a96e" opacity="0.5"/>
+            <circle cx="316" cy="84" r="2" fill="#c8a96e" opacity="0.4"/>
+            <circle cx="84" cy="316" r="2" fill="#c8a96e" opacity="0.4"/>
+            <circle cx="84" cy="84" r="2" fill="#c8a96e" opacity="0.4"/>
+            <circle cx="316" cy="316" r="2" fill="#c8a96e" opacity="0.4"/>
+          </g>
+        </svg>
+        <div class="glow-ring"></div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ PAGE 2: INFRASTRUCTURE ══════════════════ -->
+  <section class="section infrastructure" id="infrastructure">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Workspace</span>
+        <h2 class="section-title">State-of-the-Art Infrastructure</h2>
+        <p class="section-sub">Where craftsmanship meets cutting-edge technology across 25,000 sq ft of production excellence.</p>
+      </div>
+      <div class="infra-grid">
+        <div class="infra-card reveal" style="--delay:0.1s">
+          <div class="infra-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Embroidery Machines" loading="lazy"/>
+            <div class="infra-overlay">
+              <span class="infra-icon">⚙️</span>
+            </div>
+          </div>
+          <div class="infra-info">
+            <h3>Embroidery Machines</h3>
+            <p>40+ multi-head computerized embroidery machines capable of 1200 stitches per minute.</p>
+          </div>
+        </div>
+        <div class="infra-card reveal" style="--delay:0.2s">
+          <div class="infra-img-wrap">
+            <img src="https://images.unsplash.com/photo-1574180566232-aaad1b5b8450?w=600&q=80" alt="Fabric Cutting" loading="lazy"/>
+            <div class="infra-overlay">
+              <span class="infra-icon">✂️</span>
+            </div>
+          </div>
+          <div class="infra-info">
+            <h3>Fabric Cutting Area</h3>
+            <p>Precision laser-guided cutting systems ensuring zero-waste and flawless material prep.</p>
+          </div>
+        </div>
+        <div class="infra-card reveal" style="--delay:0.3s">
+          <div class="infra-img-wrap">
+            <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&q=80" alt="Textile Printing" loading="lazy"/>
+            <div class="infra-overlay">
+              <span class="infra-icon">🖨️</span>
+            </div>
+          </div>
+          <div class="infra-info">
+            <h3>Printing Section</h3>
+            <p>Digital sublimation & screen printing for photorealistic textile reproduction.</p>
+          </div>
+        </div>
+        <div class="infra-card reveal" style="--delay:0.4s">
+          <div class="infra-img-wrap">
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=80" alt="Design Workspace" loading="lazy"/>
+            <div class="infra-overlay">
+              <span class="infra-icon">🖥️</span>
+            </div>
+          </div>
+          <div class="infra-info">
+            <h3>Designing Workspace</h3>
+            <p>Advanced digitizing studio with Wilcom & Pulse software for pixel-perfect embroidery art.</p>
+          </div>
+        </div>
+        <div class="infra-card reveal" style="--delay:0.5s">
+          <div class="infra-img-wrap">
+            <img src="https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=600&q=80" alt="Production Unit" loading="lazy"/>
+            <div class="infra-overlay">
+              <span class="infra-icon">🏭</span>
+            </div>
+          </div>
+          <div class="infra-info">
+            <h3>Production Unit</h3>
+            <p>End-to-end production floor with QA inspection stations and same-day dispatch readiness.</p>
+          </div>
+        </div>
+        <div class="infra-card reveal" style="--delay:0.6s">
+          <div class="infra-img-wrap">
+            <img src="https://images.unsplash.com/photo-1604176354204-9268737828e4?w=600&q=80" alt="Thread Library" loading="lazy"/>
+            <div class="infra-overlay">
+              <span class="infra-icon">🧵</span>
+            </div>
+          </div>
+          <div class="infra-info">
+            <h3>Thread Library</h3>
+            <p>Over 3,000 Madeira & Robison-Anton thread shades organized for instant color matching.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ PAGE 3: SERVICES & TEAM ══════════════════ -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What We Offer</span>
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-sub">Premium embroidery and textile solutions crafted with uncompromising attention to detail.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal glass" style="--delay:0.1s">
+          <div class="service-icon">🪡</div>
+          <h3>Custom Embroidery</h3>
+          <p>Hand-crafted digital embroidery on any fabric with thread counts exceeding 50,000 stitches per design.</p>
+          <div class="service-line"></div>
+          <a href="#contact" class="service-link">Enquire →</a>
+        </div>
+        <div class="service-card reveal glass" style="--delay:0.2s">
+          <div class="service-icon">🏷️</div>
+          <h3>Logo Stitching</h3>
+          <p>Corporate branding embroidered to perfection on uniforms, caps, bags, and promotional merchandise.</p>
+          <div class="service-line"></div>
+          <a href="#contact" class="service-link">Enquire →</a>
+        </div>
+        <div class="service-card reveal glass" style="--delay:0.3s">
+          <div class="service-icon">👔</div>
+          <h3>Uniform Designing</h3>
+          <p>Full-service uniform creation from pattern design to embroidered final delivery for any industry.</p>
+          <div class="service-line"></div>
+          <a href="#contact" class="service-link">Enquire →</a>
+        </div>
+        <div class="service-card reveal glass" style="--delay:0.4s">
+          <div class="service-icon">🎨</div>
+          <h3>Textile Printing</h3>
+          <p>Vibrant heat-transfer, screen, and DTG printing that retains color brilliance through 200+ washes.</p>
+          <div class="service-line"></div>
+          <a href="#contact" class="service-link">Enquire →</a>
+        </div>
+        <div class="service-card reveal glass" style="--delay:0.5s">
+          <div class="service-icon">🧶</div>
+          <h3>Fabric Customization</h3>
+          <p>Bespoke fabric treatments — washes, dyes, textures, and finishes for luxury fashion applications.</p>
+          <div class="service-line"></div>
+          <a href="#contact" class="service-link">Enquire →</a>
+        </div>
+        <div class="service-card reveal glass" style="--delay:0.6s">
+          <div class="service-icon">📦</div>
+          <h3>Bulk Production</h3>
+          <p>Scalable orders from 100 to 100,000 units with consistent quality and on-time delivery guarantees.</p>
+          <div class="service-line"></div>
+          <a href="#contact" class="service-link">Enquire →</a>
+        </div>
+      </div>
+
+      <!-- TEAM -->
+      <div class="section-header reveal" style="margin-top: 6rem;">
+        <span class="section-tag">The Makers</span>
+        <h2 class="section-title">Meet Our Team</h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card reveal glass" style="--delay:0.1s">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80&face=true" alt="Aryan Mehta"/>
+            <div class="team-glow"></div>
+          </div>
+          <div class="team-info">
+            <h4>Aryan Mehta</h4>
+            <span class="team-role">Master Embroiderer</span>
+            <span class="team-exp">18 yrs experience</span>
+            <p>Specialist in 3D puff and goldwork embroidery techniques for luxury fashion houses.</p>
+          </div>
+        </div>
+        <div class="team-card reveal glass" style="--delay:0.2s">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&q=80" alt="Priya Sharma"/>
+            <div class="team-glow"></div>
+          </div>
+          <div class="team-info">
+            <h4>Priya Sharma</h4>
+            <span class="team-role">Design Director</span>
+            <span class="team-exp">14 yrs experience</span>
+            <p>Award-winning digitizer creating ultra-realistic embroidery art for global brands.</p>
+          </div>
+        </div>
+        <div class="team-card reveal glass" style="--delay:0.3s">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&q=80" alt="Rohan Das"/>
+            <div class="team-glow"></div>
+          </div>
+          <div class="team-info">
+            <h4>Rohan Das</h4>
+            <span class="team-role">Production Head</span>
+            <span class="team-exp">12 yrs experience</span>
+            <p>Lean manufacturing expert ensuring zero-defect bulk production with ISO standards.</p>
+          </div>
+        </div>
+        <div class="team-card reveal glass" style="--delay:0.4s">
+          <div class="team-img-wrap">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&q=80" alt="Nisha Patel"/>
+            <div class="team-glow"></div>
+          </div>
+          <div class="team-info">
+            <h4>Nisha Patel</h4>
+            <span class="team-role">Color Specialist</span>
+            <span class="team-exp">10 yrs experience</span>
+            <p>Pantone-certified textile colorist with expertise in sustainable dyeing processes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ PAGE 4: TESTIMONIALS ══════════════════ -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Client Words</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-sub">Trusted by fashion houses, corporates, and designers across the globe.</p>
+      </div>
+    </div>
+    <div class="testi-carousel-wrap">
+      <div class="testi-track" id="testiTrack">
+        <!-- Card 1 -->
+        <div class="testi-card glass">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">XON transformed our entire uniform line. The precision of each embroidered logo was flawless — every stitch exactly where it should be. Our team looks more professional than ever.</p>
+          <div class="testi-bottom">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="James Whitfield"/>
+            <div class="testi-client">
+              <strong>James Whitfield</strong>
+              <span>CEO, Meridian Corp</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="testi-card glass">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">The bespoke embroidery collection XON created for our autumn line was breathtaking. The floral patterns had a depth and texture I've never seen from any other studio. Absolutely world-class.</p>
+          <div class="testi-bottom">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=100&q=80" alt="Sophie Leclair"/>
+            <div class="testi-client">
+              <strong>Sophie Leclair</strong>
+              <span>Creative Director, Maison Élite</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="testi-card glass">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">From digitizing to final delivery, XON's process was seamless. We ordered 5,000 embroidered caps and received them two days ahead of schedule with zero quality issues. Remarkable.</p>
+          <div class="testi-bottom">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=100&q=80" alt="Marcus Thompson"/>
+            <div class="testi-client">
+              <strong>Marcus Thompson</strong>
+              <span>Brand Manager, SportEdge</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="testi-card glass">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">XON understood our heritage brand language instantly. The hand-feel of their embroidery on cashmere was indistinguishable from traditional hand-stitching. Our clients were amazed.</p>
+          <div class="testi-bottom">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="Lena Okafor"/>
+            <div class="testi-client">
+              <strong>Lena Okafor</strong>
+              <span>Founder, Lena & Co.</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="testi-card glass">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">We partnered with XON for our hotel staff uniforms across 14 properties. The consistency of embroidery quality across 8,000 pieces was exceptional. They are our permanent vendor now.</p>
+          <div class="testi-bottom">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80" alt="David Reyes"/>
+            <div class="testi-client">
+              <strong>David Reyes</strong>
+              <span>Director, Grand Luxe Hotels</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="testi-card glass">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">The custom patch collection XON created for our streetwear drop sold out in 48 hours. The texture and color vibrancy of each embroidered piece was something our community absolutely loved.</p>
+          <div class="testi-bottom">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80" alt="Keiko Tanaka"/>
+            <div class="testi-client">
+              <strong>Keiko Tanaka</strong>
+              <span>Designer, URBAN.STITCH</span>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-controls">
+        <button class="testi-btn" id="testiPrev">←</button>
+        <div class="testi-dots" id="testiDots"></div>
+        <button class="testi-btn" id="testiNext">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ PAGE 5: ABOUT ══════════════════ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title">Weaving Excellence<br><em>Since 1998</em></h2>
+          <p class="about-para">XON Embroidery Studio was founded in Chennai with a single vision: to elevate textile art to its highest form. What began as a boutique atelier with 4 machines and a team of 8 artisans has grown into South Asia's most respected embroidery house.</p>
+          <p class="about-para">Today, we operate 40+ machines, employ 120 skilled craftspeople, and serve clients across 28 countries — from luxury fashion maisons in Paris to corporate giants in New York.</p>
+          <div class="mission-vision">
+            <div class="mv-card">
+              <h4>🎯 Mission</h4>
+              <p>To democratize premium embroidery craftsmanship, making world-class textile art accessible to brands of all scales.</p>
+            </div>
+            <div class="mv-card">
+              <h4>🌟 Vision</h4>
+              <p>To be the global benchmark for embroidery innovation — where traditional artistry and digital precision converge.</p>
+            </div>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item"><span class="t-year">1998</span><span class="t-event">Founded in Chennai with 4 machines</span></div>
+            <div class="timeline-item"><span class="t-year">2005</span><span class="t-event">First international client — UK retail brand</span></div>
+            <div class="timeline-item"><span class="t-year">2012</span><span class="t-event">ISO 9001 certification & 2nd factory</span></div>
+            <div class="timeline-item"><span class="t-year">2018</span><span class="t-event">40+ machines, 28 countries served</span></div>
+            <div class="timeline-item"><span class="t-year">2024</span><span class="t-event">AI-assisted digitizing lab launched</span></div>
+          </div>
+        </div>
+        <div class="about-right reveal">
+          <div class="contact-card glass" id="contact">
+            <h3>Get In Touch</h3>
+            <p>Ready to bring your vision to fabric? Let's talk.</p>
+            <div class="contact-info">
+              <div class="ci-item">
+                <span class="ci-icon">📍</span>
+                <div>
+                  <strong>Address</strong>
+                  <p>12 Silk Thread Lane, T. Nagar<br>Chennai, Tamil Nadu 600017</p>
+                </div>
+              </div>
+              <div class="ci-item">
+                <span class="ci-icon">📞</span>
+                <div>
+                  <strong>Phone</strong>
+                  <p>+91 98400 56789</p>
+                </div>
+              </div>
+              <div class="ci-item">
+                <span class="ci-icon">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <p>studio@xonembroidery.com</p>
+                </div>
+              </div>
+              <div class="ci-item">
+                <span class="ci-icon">🕐</span>
+                <div>
+                  <strong>Hours</strong>
+                  <p>Mon–Sat: 9am – 7pm IST</p>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form">
+              <input type="text" placeholder="Your Name" class="form-input"/>
+              <input type="email" placeholder="Email Address" class="form-input"/>
+              <textarea placeholder="Tell us about your project..." class="form-textarea"></textarea>
+              <button class="btn btn-primary" style="width:100%">Send Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><span class="logo-x">X</span><span class="logo-on">ON</span></div>
+        <p>Premium embroidery and textile craftsmanship, stitching stories into fabric since 1998.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.627 0-12 5.373-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 0 1 .083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#infrastructure">Infrastructure</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Custom Embroidery</a></li>
+          <li><a href="#services">Logo Stitching</a></li>
+          <li><a href="#services">Uniform Designing</a></li>
+          <li><a href="#services">Textile Printing</a></li>
+          <li><a href="#services">Bulk Production</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Get exclusive embroidery trends and offers.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Your email address" />
+          <button>Subscribe</button>
+        </div>
+        <p class="newsletter-note">No spam. Unsubscribe anytime.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 XON Embroidery Studio. All rights reserved. Crafted with <span style="color:#c4607a">♥</span> in Chennai.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="progress-bar" id="progressBar"></div>
+  <a href="#home" class="back-top" id="backTop" aria-label="Back to top">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
